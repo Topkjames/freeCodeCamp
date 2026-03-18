@@ -1,0 +1,66 @@
+body {
+  background-color: rgb(35, 27, 54);
+  color: rgb(255, 255, 255);
+  font-family: Calibri, Arial;
+}
+
+.container {
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: rgb(9, 1, 27);
+  border: 2px solid rgb(198, 254, 243);
+  border-radius: 15px;
+}
+h1 {
+  color: rgb(198, 254, 243);
+  font-family: Tahoma;
+  text-align: center;
+}
+
+.freecodecamp {
+  font-size: 14px;
+}
+
+a {
+  color: rgb(198, 254, 243);
+  text-decoration: none;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+  padding: 1px 4px 1px 4px;
+}
+
+a:visited {
+  color: rgba(255, 255, 255, 0.457);
+  background-color: rgb(198, 254, 243);
+  font-size: 10px;
+  transition: 1.5s;
+}
+
+
+a:hover {
+  color: rgb(9, 1, 27);
+  text-decoration: none;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 3px;
+  padding: 1px 4px 1px 4px;
+  transition: 0.8s;
+}
+
+a:active {
+  color: white;
+  background-color: rgba(255, 255, 255, 0);
+  font-size: 10px;
+  transition: 1.5s;
+}
+
+a:focus {
+  border: 2px solid rgb(198, 254, 243);
+}
+
+.boxes {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  margin: 17px;
+  border-radius: 7px;
+}

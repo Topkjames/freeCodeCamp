@@ -1,0 +1,76 @@
+body {
+    background: linear-gradient(to left, #01301a, #01092b, #01301a);
+    color: #f6fff3;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin: 20px 0 0 0;
+    color: #f6fff3;
+}
+
+.profile-card {
+    background: #012b1d5f;
+    padding: 20px;
+    max-width: 300px;
+    width: 70vw;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 8px 5px rgba(0, 0, 0, 0.2);
+}
+
+img {
+    display: block;
+    width: 20vh;
+    margin: 30px auto;
+    border-radius: 50%;
+}
+
+.jod-description {
+    text-align: center;
+    font-size: 1.2em;
+    color: #f6fff3;
+    font-size: 1.5em;
+}
+
+.bio {
+    text-align: center;
+    font-size: 1.2em;
+    color: #f6fff3;
+    margin: 20px 0;
+    font-style: normal;
+}
+
+.social-icon {
+    width: 3.5em;
+    margin-bottom: 0;
+}
+
+button {
+    display: block;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 5px 10px;
+    font-size: 1.5em;
+    border-radius: 5px;
+    border: none;
+    background: #4cdbc4;
+    color: #01092b;
+}
+
+a {
+    text-decoration: none;
+    cursor: auto;
+}
+
+button:hover {
+    background: #32495d;
+    color: #4cdbc4;
+}

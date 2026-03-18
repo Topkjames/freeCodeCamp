@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(90deg, #012b29, #011d21, #012b29);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  min-width: 700px;
+  height: 650px;
+  background-color: #fff;
+  z-index: -3;
+}
+
+#house {
+  box-sizing: content-box;
+  position: relative;
+  z-index: -1;
+  top: 20%;
+  left: 0;
+  width: 500px;
+  height: 400px;
+  background: linear-gradient(180deg, #682506 25%,#682506 55%, #925031 85%, #682506);
+  border: 3px solid #f79c00;
+  margin: auto;
+}
+
+#roof, #chimney, #window-1, #window-2, #door {
+  position: absolute;
+}
+
+#roof {
+  top: 0;
+  width: 500px;
+  height: 100px;
+  background-color: #000;
+  border: 1px solid #f79c00;
+}
+
+#chimney {
+  top: -50px;
+  right: 60px;
+  width: 75px;
+  height: 50px;
+  background-color: grey;
+  z-index: -2;
+  border: 2px solid #001311;
+  border-radius: 5px;
+}
+
+#window-1 {
+  position: absolute;
+  bottom: 160px;
+  left: 25px;
+  z-index: 3;
+  width: 120px;
+  height: 110px;
+  background-color: #fff;
+  border: 3px solid #f79c00;
+}
+
+#window-2 {
+  position: absolute;
+  bottom: 160px;
+  right: 25px;
+  z-index: 3;
+  width: 120px;
+  height: 110px;
+  background-color: #fff;
+  border: 3px solid #f79c00;
+}
+
+#door {
+  position: absolute;
+  bottom: 0;
+  left: 185px;
+  z-index: 3;
+  width: 130px;
+  height: 170px;
+  background-color: #fff;
+  border: 3px solid #f79c00;
+}
+
+.divider-1 {
+  position: absolute;
+  left: 47%;
+  width: 1px;
+  height: 105px;
+  background-color: #f79c00;
+  border: 1px solid #f79c00;
+}
+
+.divider-2 {
+  position: absolute;
+  left: 47%;
+  width: 1px;
+  height: 105px;
+  background-color: #f79c00;
+  border: 1px solid #f79c00;
+}
+
+.door-handle {
+  position: absolute;
+  top: 20%;
+  right: 7%;
+  width: 22px;
+  height: 22px;
+  background-color: #cf8504;
+  border-radius: 100%;
+}

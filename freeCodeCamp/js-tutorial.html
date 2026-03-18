@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript for Beginners</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .lesson {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .lesson:hover {
+            transform: translateY(-5px);
+        }
+        
+        .lesson h2 {
+            color: #2575fc;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+        
+        .code-block {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .interactive {
+            background-color: #eef5ff;
+            border-left: 4px solid #2575fc;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        button {
+            background-color: #2575fc;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background-color 0.3s;
+            margin: 5px;
+        }
+        
+        button:hover {
+            background-color: #1a5fd8;
+        }
+        
+        input {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 100%;
+            margin: 10px 0;
+        }
+        
+        .output {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+            min-height: 50px;
+        }
+        
+        .tip {
+            background-color: #fff9db;
+            border-left: 4px solid #ffd43b;
+            padding: 10px 15px;
+            margin: 15px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #6c757d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JavaScript for Beginners</h1>
+            <p class="subtitle">Learn by doing - Interactive JavaScript Tutorial</p>
+        </header>
+        
+        <div class="content">
+            <!-- Lesson 1: Variables -->
+            <div class="lesson">
+                <h2>1. Variables</h2>
+                <p>Variables are containers for storing data values.</p>
+                
+                <div class="code-block">
+                    // Declaring variables<br>
+                    let name = "John";<br>
+                    const age = 25;<br>
+                    var isStudent = true;<br><br>
+                    
+                    // Using variables<br>
+                    console.log(name); // Output: John
+                </div>
+                
+                <div class="interactive">
+                    <h3>Try it yourself:</h3>
+                    <p>Change the values and see what happens!</p>
+                    <input type="text" id="varName" placeholder="Enter a name" value="John">
+                    <input type="number" id="varAge" placeholder="Enter age" value="25">
+                    <button onclick="updateVariables()">Update Variables</button>
+                    <div class="output" id="varOutput">
+                        Name: John, Age: 25
+                    </div>
+                </div>
+                
+                <div class="tip">
+                    <strong>Tip:</strong> Use <code>let</code> for variables that can change, and <code>const</code> for variables that won't change.
+                </div>
+            </div>
+            
+            <!-- Lesson 2: Data Types -->
+            <div class="lesson">
+                <h2>2. Data Types</h2>
+                <p>JavaScript has several data types:</p>
+                
+                <div class="code-block">
+                    // String<br>
+                    let text = "Hello World";<br><br>
+                    
+                    // Number<br>
+                    let number = 42;<br><br>
+                    
+                    // Boolean<br>
+                    let isTrue = true;<br><br>
+                    
+                    // Array<br>
+                    let fruits = ["Apple", "Banana", "Orange"];<br><br>
+                    
+                    // Object<br>
+                    let person = {<br>
+                    &nbsp;&nbsp;name: "Alice",<br>
+                    &nbsp;&nbsp;age: 30<br>
+                    };
+                </div>
+                
+                <div class="interactive">
+                    <h3>Check Data Types:</h3>
+                    <input type="text" id="dataInput" placeholder="Enter any value" value="Hello">
+                    <button onclick="checkDataType()">Check Data Type</button>
+                    <div class="output" id="dataOutput">
+                        Type will appear here
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Lesson 3: Functions -->
+            <div class="lesson">
+                <h2>3. Functions</h2>
+                <p>Functions are reusable blocks of code that perform a specific task.</p>
+                
+                <div class="code-block">
+                    // Function declaration<br>
+                    function greet(name) {<br>
+                    &nbsp;&nbsp;return "Hello, " + name + "!";<br>
+                    }<br><br>
+                    
+                    // Function call<br>
+                    let message = greet("Sarah");<br>
+                    console.log(message); // Output: Hello, Sarah!
+                </div>
+                
+                <div class="interactive">
+                    <h3>Create a greeting:</h3>
+                    <input type="text" id="funcName" placeholder="Enter your name" value="Sarah">
+                    <button onclick="createGreeting()">Create Greeting</button>
+                    <div class="output" id="funcOutput">
+                        Greeting will appear here
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Lesson 4: DOM Manipulation -->
+            <div class="lesson">
+                <h2>4. DOM Manipulation</h2>
+                <p>The Document Object Model (DOM) allows JavaScript to change HTML content.</p>
+                
+                <div class="code-block">
+                    // Changing HTML content<br>
+                    document.getElementById("demo").innerHTML = "New content!";<br><br>
+                    
+                    // Changing styles<br>
+                    document.getElementById("demo").style.color = "red";<br><br>
+                    
+                    // Handling events<br>
+                    button.addEventListener("click", function() {<br>
+                    &nbsp;&nbsp;// Code to execute on click<br>
+                    });
+                </div>
+                
+                <div class="interactive">
+                    <h3>Change this text:</h3>
+                    <input type="text" id="domInput" placeholder="Enter new text" value="I can change!">
+                    <button onclick="changeText()">Change Text</button>
+                    <button onclick="changeColor()">Change Color</button>
+                    <button onclick="resetDom()">Reset</button>
+                    <div class="output" id="domOutput">
+                        This text can be changed!
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Keep practicing! JavaScript gets easier with time and practice.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Lesson 1: Variables
+        function updateVariables() {
+            let name = document.getElementById("varName").value;
+            let age = document.getElementById("varAge").value;
+            document.getElementById("varOutput").innerHTML = `Name: ${name}, Age: ${age}`;
+        }
+        
+        // Lesson 2: Data Types
+        function checkDataType() {
+            let input = document.getElementById("dataInput").value;
+            let type = typeof input;
+            
+            // Check if it's a number
+            if (!isNaN(input) && input.trim() !== "") {
+                type = "number";
+            }
+            
+            document.getElementById("dataOutput").innerHTML = 
+                `Value: "${input}"<br>Data Type: ${type}`;
+        }
+        
+        // Lesson 3: Functions
+        function createGreeting() {
+            let name = document.getElementById("funcName").value;
+            let greeting = `Hello, ${name}! Welcome to JavaScript.`;
+            document.getElementById("funcOutput").innerHTML = greeting;
+        }
+        
+        // Lesson 4: DOM Manipulation
+        function changeText() {
+            let newText = document.getElementById("domInput").value;
+            document.getElementById("domOutput").innerHTML = newText;
+        }
+        
+        function changeColor() {
+            let colors = ["#2575fc", "#6a11cb", "#ff6b6b", "#4ecdc4", "#45b7d1", "#ffa500"];
+            let randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.getElementById("domOutput").style.color = randomColor;
+        }
+        
+        function resetDom() {
+            document.getElementById("domOutput").innerHTML = "This text can be changed!";
+            document.getElementById("domOutput").style.color = "#333";
+            document.getElementById("domInput").value = "I can change!";
+        }
+    </script>
+</body>
+</html>

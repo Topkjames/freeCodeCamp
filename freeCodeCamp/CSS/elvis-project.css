@@ -1,0 +1,340 @@
+:root {
+    --background-color: #000;
+    --text-color: #fff;
+    --light-gray-color: #acacac;
+    --dark-gray-color: #303030;
+    --highlight-color: #dce4f6;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0 10px;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 15vh;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: none;
+    z-index: 1000;
+    display: grid;
+    grid-template-columns: 1fr 3fr 3fr 1fr;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.freepik {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 2rem;
+    padding-left: 10px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+}
+
+li a {
+    padding: 5px;
+    font-size: 1.2rem;
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.search-box {
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--dark-gray-color);
+    border-radius: 20px;
+    margin-left: 20px;
+}
+
+.icon1 {
+    color: var(--light-gray-color);
+    font-size: 1.2rem;
+    padding: 0 10px;
+    height: 90%;
+    width: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+}
+
+input[type="text"] {
+    width: 95%;
+    height: 90%;
+    background-color: var(--dark-gray-color);
+    border: none;
+    color: var(--text-color);
+    justify-self: end;
+    border-radius: 20px;
+}
+
+input[type="text"]:focus {
+    outline: none;
+}
+
+.sign-in {
+    margin: auto;
+}
+
+.google-veo {
+    width: 270px;
+    text-align: center;
+    font-size: 1.1rem;
+    background-color: var(--backgrounod-color);
+    padding: 10px;
+    margin: 20vh auto 5vh auto;
+    border: 1px solid var(--text-color);
+    border-radius: 20px;
+    color: var(--highlight-color);
+    font-weight: 700;
+}
+
+.new {
+    background-color: var(--highlight-color);
+    color: var(--background-color);
+    font-size: 0.8rem;
+    padding: 5px 5px;
+    border-radius: 2px;
+    margin-left: 5px;
+}
+
+.creative-work {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--text-color);
+    font-weight: 400;
+    margin-bottom: 5vh;
+}
+
+.assets {
+    text-align: center;
+    font-size: 1.3rem;
+    color: var(--light-gray-color);
+    font-weight: 400;
+    margin-bottom: 5vh;
+}
+
+.get-started {
+    width: 170px;
+    text-align: center;
+    font-size: 0.8rem;
+    background-color: var(--text-color);
+    color: var(--background-color);
+    padding: 10px;
+    margin: 0 auto 5vh auto;
+    border-radius: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 18px;
+    letter-spacing: 0.3px;
+}
+
+.get-started a {
+    text-decoration: none;
+    color: var(--background-color);
+}
+
+.fa-solid {
+    margin-left: 5px;
+    font-size: 0.9rem;
+}
+
+.picture-holder {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    background-color: var(--background-color);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 25vh;
+}
+
+.bag {
+    position: absolute;
+    top: -10px;
+    left: 40px;
+    width: 23vw;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.hair-glow {
+    position: absolute;
+    top: 50px;
+    left: 22vw;
+    width: 53vw;
+    height: 33vh;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px;
+
+}
+
+.ai-image {
+    position: absolute;
+    top: -10vh;
+    right: 10px;
+    width: 21vw;
+}
+
+.cartoon1 {
+    position: absolute;
+    bottom: -20.5vh;
+    left: 60px;
+    width: 86vw;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.second {
+    position: absolute;
+    right: -1px;
+    z-index: 5;
+    top: 55vh;
+    width: 6vw;
+    height: 45vh;
+    object-fit: cover;
+    object-position: left;
+    border-radius: 20px 0 0 20px;
+}
+
+.taken {
+    text-align: left;
+    font-size: 2.2rem;
+    margin-left: 60px;
+    margin-right: 20vh;
+}
+
+.taken span {
+    color: var(--light-gray-color);
+}
+
+.logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 115px;
+    margin: 10vh auto 10vh auto;
+}
+
+.logos img {
+    width: 120px;
+    object-fit: contain;
+}
+
+.for-image-grid {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    margin: 0 7vh 0 10vh;
+}
+
+.for-image-grid p {
+    margin-bottom: 2vh;
+    font-size: 1.2rem;
+    color: var(--light-gray-color);
+    padding: 2vh 2vw;
+}
+
+.details p:hover {
+    color: var(--text-color);
+    background-color: var(--dark-gray-color);
+    padding: 2vh 2vw;
+    width: 37%;
+    margin-bottom: 2vh;
+    border-radius: 5vh;
+    cursor: pointer;
+}
+
+.for-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 4vh;
+    width: 100%;
+    height: 100vh;
+}
+
+.coated {
+    position: relative;
+    border-radius: 20px;
+    height: 55vh;
+}
+
+.coated img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: top;
+}
+
+p[class="image-text"] {
+    position: absolute;
+    top: -15px;
+    font-size: 1.3rem;
+    color: var(--text-color);
+    text-shadow: var(--background-color) 2px 0 4px;
+}
+
+p[class="image-text dark-version"] {
+    position: absolute;
+    bottom: 10px;
+    width: 23%;
+    padding: 1.5vh;
+    margin-left: 2vw;
+    border-radius: 4vw;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-size: 1rem;
+    text-align: center;
+}
+
+.icon-holder {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    background-color: var(--background-color);
+    border-radius: 100%;
+    height: 35px;
+    width: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-holder div {
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    border: 2px solid var(--text-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-holder i {
+    color: var(--text-color);
+    font-size: 0.5rem;
+    line-height: 35px;
+    text-align: center;
+}

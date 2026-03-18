@@ -1,0 +1,75 @@
+:root {
+    --white-color: #ffffff;
+    --main-bg-color: #edeef0;
+    --main-text-color: #2b2c2d;
+    --red-color: #cc2626;
+    --light-red-color: #f00;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--main-bg-color);
+    color: var(--main-text-color);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 0;
+}
+
+.datalist-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 170px;
+    height: 100px;
+    border-right: 1px solid var(--main-text-color);
+}
+
+select {
+  width: 70%;
+  height: 35%;
+  border-radius: 35px;
+  padding: 10px;
+}
+
+.dark-div {
+    width: 100%;
+    height: 60px;
+    background-color: var(--main-text-color);
+}
+
+.red-div {
+    width: 22%;
+    height: 100%;
+    background-color: var(--red-color);
+    clip-path: polygon(
+    0% 0%, 
+    100% 0%,
+    85% 100%,
+    0% 100% 
+  );
+}
+
+.smaller-red-div {
+    width: 94%;
+    height: 100%;
+    background-color: var(--light-red-color);
+    clip-path: polygon(
+    0% 0%, 
+    100% 0%,
+    84% 100%,
+    0% 100% 
+  );
+}
+
+.details-div {
+    width: 100%;
+    height: 60px;
+    background-color: var(--white-color);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    margin-bottom: 34px;
+}

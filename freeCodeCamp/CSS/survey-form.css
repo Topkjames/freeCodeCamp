@@ -1,0 +1,23 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    --white-color: #e3f5f8;
+    --light-color: #66d9e9;
+    --dark-color: #061d47;
+}
+
+body {
+    background-color: var(--dark-color);
+    color: var(--white-color);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+    grid-column: 1 / -1;
+}

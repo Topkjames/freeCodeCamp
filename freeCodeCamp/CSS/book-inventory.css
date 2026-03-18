@@ -1,0 +1,105 @@
+body {
+  font-family: sans-serif;
+  color: #000026;
+}
+
+section {
+  max-width: 60rem;
+  margin: 30px auto;
+  border: 2px solid #d0d0d5;
+}
+
+h1 {
+  font-size: 1.75rem;
+  padding: 5px;
+}
+
+table {
+  border-collapse: collapse;
+  border: 0;
+  width: 100%;
+  position: relative;
+  margin-top: 1rem;
+}
+
+thead {
+  background-image: linear-gradient(to bottom, #c5e5f0 30%, #71d2fc 100%);
+  height: 2.2rem;
+  text-align: center;
+}
+
+tr[class="read"] {
+  background-image: linear-gradient(to bottom, #cefbe4 30%, #96ff98 100%);
+  height: 2.7rem;
+  text-align: center;
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(to bottom, #f1f6f2 30%, #d1e4ce 100%);
+  height: 2.7rem;
+  text-align: center;
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(to bottom, #ffefcd 30%, #ffdc9b 100%);
+  height: 2.7rem;
+  text-align: center;
+}
+
+span {
+  display: inline-block;
+}
+
+span.status, span[class^="rate"] {
+  height: 20px;
+  width: 100px;
+  padding: 1px;
+}
+
+tr[class="to-read"] span[class="status"] {
+  border: 2.5px solid #bd4135;
+   background-image: linear-gradient(to bottom, #ff7e73, #fc1e07);
+  padding: 5px 10px;
+  border-radius: 18px;
+}
+
+tr[class="read"] span[class="status"] {
+  border: 2.5px solid #4bb84f;
+  background-image: linear-gradient(to bottom, #89f088, #2bdc2f);
+  padding: 5px 10px;
+  border-radius: 18px;
+}
+
+tr[class="in-progress"] span[class="status"] {
+  border: 2.5px solid #ba9343;
+  background-image: linear-gradient(to bottom, #f8d07a, #eda91b);
+  padding: 5px 10px;
+  border-radius: 18px;
+}
+
+span[class="status"], span[class^="rate"] {
+  height: 17px;
+  width: 90px;
+  padding: 5px 10px;
+}
+
+span[class^="rate"] > span {
+  height: 17px;
+  width: 17px;
+  border: 1px solid #bd4135;
+  border-radius: 100%;
+  margin: 2px;
+  background-color: #fefefe;
+}
+
+span[class*="one"] > span:first-child {
+  background-image: linear-gradient(to bottom, #f1cd00, #f5a700);
+}
+
+span[class*="two"] > span:nth-child(-n+2) {
+  background-image: linear-gradient(to bottom, #f1cd00, #f5a700);
+}
+
+span[class*="three"] > span {
+  background-image: linear-gradient(to bottom, #f1cd00, #f5a700);
+}

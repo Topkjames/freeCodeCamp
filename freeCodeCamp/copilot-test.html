@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page</title>
+  <link rel="stylesheet" href="/CSS/copilot-test.css" />
+</head>
+<body>
+    <main class="container">
+        <h1>Welcome Page</h1>
+        <p class="">Fill in the options with the correct information</p>
+        <form id="passwordForm" autocomplete="off" method="post">
+    <label for="full-name">Full Name:</label>
+    <input type="text" id="full-name" name="full-name" required>
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" required>
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" required minlength="8">
+    <label for="confirm-password">Confirm Password</label>
+    <input type="password" id="confirm-password" name="confirm-password" required minlength="8">
+    <button type="submit">Submit</button>
+    <p id="validation-message"></p>
+    <p class="message">Already registered? <a href="/copilot-login-page.html">Sign In</a></p>
+    <p class="notice">Never share your password. This form is for demonstration purpose only.</p>
+</form>
+    </main>
+    <script>
+    const password = document.getElementById('password');
+    const confirm_password = document.getElementById('confirm-password');
+    // Now selecting the new element by its ID
+    const validationMessage = document.getElementById('validation-message');
+
+    document.getElementById('passwordForm').addEventListener('submit', function(event) {
+        if (password.value !== confirm_password.value) {
+            event.preventDefault(); // Stop the form from submitting
+            validationMessage.textContent = "Passwords do not match!";
+            validationMessage.style.color = "red";
+        } else {
+            validationMessage.textContent = "Passwords match!";
+            validationMessage.style.color = "green";
+        }
+    });
+</script>
+</body>
+</html>

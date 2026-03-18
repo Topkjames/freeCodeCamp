@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f5f6f7;
+}
+
+.header {
+  text-align: center;
+  text-transform: uppercase;
+  padding: 32px;
+  background-color: #0a0a23;
+  color: #fff;
+  border-bottom: 4px solid #fdb347;
+  width: 35%;
+  margin: 3px auto;
+
+}
+
+.gallery {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 10px;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 350px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 0 2px 2px #18140163;
+}
+
+.gallery::after {
+  content: "";
+  width: 350px;
+}
+
+#header {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  text-transform: uppercase;
+  color: #ffe97a;
+  height: 10vh;
+  background: #0a0a23;
+  font-size: 1.3vw;
+  margin: 2px auto 3vh auto;
+  border-radius: 30px;
+  width: 35%;
+}
+
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  width: 300px;
+  height: 120px;
+  border-radius: 5px;
+}
+
+.left {
+  align-self: flex-start;
+  height: 100%;
+  width: 30%;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 5px;
+}
+
+.middle {
+  align-self: center;
+  flex-direction: column;
+  height: 100%;
+  width: 30%;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 5px;
+}
+
+.right {
+  align-self: flex-end;
+  height: 100%;
+  width: 30%;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 5px;
+}
+
+footer {
+  background: #0a0a23;
+  height: 2vh;
+  width: 35%;
+  margin: 3vh auto;
+  border-radius: 3px;
+}
+
+img {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+}
+
+.smaller {
+  object-fit: contian;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Showroom-World — Login</title>
+    <link rel="stylesheet" href="../style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="brand">Showroom-World</h1>
+        <nav class="site-nav"><a class="nav-link" href="../index.html">Home</a></nav>
+      </div>
+    </header>
+
+    <main class="login-wrap">
+      <div class="login-card">
+        <h2>Welcome back</h2>
+        <p class="lead">Sign in to access your showroom dashboard.</p>
+
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@company.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="••••••••" required>
+          </div>
+
+          <div class="form-group actions">
+            <label class="small"><input id="remember" type="checkbox"> Remember me</label>
+            <a class="muted-link" href="#">Forgot password?</a>
+          </div>
+
+          <div class="form-group">
+            <button type="submit" class="btn-primary">Sign in</button>
+          </div>
+
+          <div id="error-msg" class="error" aria-live="polite"></div>
+        </form>
+
+        <p class="small">Don't have an account? <a href="#">Get started</a></p>
+      </div>
+    </main>
+
+    <script src="../scripts/login.js" defer></script>
+  </body>
+</html>

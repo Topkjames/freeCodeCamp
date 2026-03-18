@@ -1,0 +1,153 @@
+:root {
+    --test-color: #fff;
+    --text-color: #9bfab0;
+    --lightgreen-color: #016301;
+    --background-color: #0501117e;
+    --lighter-color: #8a8a8a96;
+    --darkgreen-color: #021608;
+    --darkgrey-color: #1b1b1b;
+}
+
+body {
+    background-color: var(--darkgrey-color);
+    color: var(--test-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 90%;
+    max-width: 350px;
+    background-color: var(--background-color);
+    box-shadow: 0px 0px 10px var(--lighter-color);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+main p:first-of-type {
+    margin-top: 0;
+    font-size: 0.9rem;
+    text-align: center;
+    font-weight: 300;
+}
+
+.message {
+    text-align: right;
+    margin-bottom: none; !important
+}
+
+label[for="remember-me"] {
+    margin: 0; !important
+    padding: 0;
+    display: inline-block;
+}
+
+input[type="checkbox"] {
+    display: inline-block;
+    vertical-align: middle;
+    margin: none; !important
+}
+
+label:not([for="remember-me"]) {
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    font-size: 1rem;
+    color: var(--test-color);
+}
+
+input:not([type="checkbox"]) {
+    width: 95%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--darkgrey-color);
+    color: var(--test-color);
+    font-size: 1rem;
+}
+
+label[for="remember-me"]:checked {
+    color: var(--lightgreen-color);
+} 
+
+input[type="checkbox"]:checked {
+    background-color: var(--lightgreen-color);
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--lightgreen-color);
+    color: var(--test-color);
+    font-size: 1.2rem;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--darkgreen-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+span:last-of-type {
+    margin-left: 100px;
+}
+
+a {
+    margin-top: 15px;
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+form p:last-of-type {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--test-color);
+    margin-top: 20px;
+    background-color: var(--darkgrey-color);
+    padding: 10px;
+}
+
+#validation-message {
+    text-align: center;
+    font-size: 0.9rem;
+    margin: 5px;
+    color: var(--text-color);
+}
+
+.message {
+    text-align: center;
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 10px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    form p {
+        font-size: 0.8rem;
+    }
+}

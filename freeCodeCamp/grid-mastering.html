@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Mastering</title>
+    <style>
+        .wrapper {
+            display: grid;
+            grid-template-columns: 70% 30%;
+            /*
+            grid-column-gap: 1em;
+            grid-row-gap: 1em;
+            */
+            grid-gap: 1em;
+        }
+      .wrapper > div {
+        background-color: #eee;
+        padding: 1em;
+      }
+
+      .wrapper > div:nth-child(odd) {
+        background-color: #ddd;
+      }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum debitis quas, delectus voluptate voluptatem quam repellendus accusamus possimus praesentium dolorum eligendi pariatur expedita iusto error, nam vitae ea. Praesentium distinctio, aut voluptatem illum repellat itaque neque sed. Laboriosam, eos quisquam. Sequi nulla nobis ut quo. Eius iusto nihil numquam eos ipsam porro repellendus optio mollitia dignissimos. Voluptatibus fugit, aspernatur quia, tempore sapiente perspiciatis sint dolor veritatis laudantium molestiae, ipsa id ipsam mollitia explicabo maxime recusandae. Quam eum porro minima aliquam.
+        </div>
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure, voluptatibus vitae ipsum illum eveniet ab ea nobis omnis mollitia provident ipsa at illo porro exercitationem facilis nisi itaque. Ea, a!
+        </div>
+        <div> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum debitis quas, delectus voluptate voluptatem quam repellendus accusamus possimus praesentium dolorum eligendi pariatur expedita iusto error, nam vitae ea. Praesentium distinctio, aut voluptatem illum repellat itaque neque sed. Laboriosam, eos quisquam. Sequi nulla nobis ut quo. Eius iusto nihil numquam eos ipsam porro repellendus optio mollitia dignissimos. Voluptatibus fugit, aspernatur quia, tempore sapiente perspiciatis sint dolor veritatis laudantium molestiae, ipsa id ipsam mollitia explicabo maxime recusandae. Quam eum porro minima aliquam.
+        </div>
+        <div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure, voluptatibus vitae ipsum illum eveniet ab ea nobis omnis mollitia provident ipsa at illo porro exercitationem facilis nisi itaque. Ea, a!
+        </div>
+    </div>
+</body>
+</html>
